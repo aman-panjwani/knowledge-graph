@@ -1,0 +1,101 @@
+supplier_id,supplier_name,country,risk_tier
+SUP001,Global Parts Ltd,Germany,low
+SUP002,Asia Manufacturing Co,Vietnam,medium
+SUP003,Reliable Logistics Inc,USA,low
+SUP004,Eastern Electronics,China,high
+SUP005,Nordic Components,Sweden,low
+SUP006,Emerging Suppliers Ltd,India,medium
+SUP007,Pacific Materials,Thailand,medium
+SUP008,Delta Industrial,Mexico,low
+SUP009,Alpha Precision,Japan,low
+SUP010,Rapid Supply Chain,Brazil,high
+SUP011,TechFlow Solutions,South Korea,low
+SUP012,Industrial Dynamics,Poland,medium
+SUP013,Summit Manufacturing,Canada,low
+SUP014,Phoenix Components,Turkey,high
+SUP015,Prime Materials Inc,Australia,low
+SUP016,Apex Electronics,Singapore,low
+SUP017,Dynamic Supply Corp,Indonesia,high
+SUP018,CoreTech Industries,Taiwan,low
+SUP019,Frontier Logistics,Russia,high
+SUP020,Precision Partners,Italy,low
+SUP021,Quantum Manufacturing,Spain,medium
+SUP022,Sterling Supply Chain,UK,low
+SUP023,Atlas Components,France,low
+SUP024,Velocity Industries,Portugal,medium
+SUP025,Innovation Works Ltd,Netherlands,low
+SUP026,Prime Distributors,Belgium,low
+SUP027,Nexus Manufacturing,Austria,medium
+SUP028,Catalyst Electronics,Hungary,medium
+SUP029,Genesis Parts Co,Czech Republic,low
+SUP030,Horizon Logistics,Romania,high
+SUP031,Infinity Components,Greece,medium
+SUP032,Quantum Supplies,Croatia,high
+SUP033,Titan Manufacturing,Serbia,medium
+SUP034,Victory Industrial,Bulgaria,high
+SUP035,Zenith Parts Ltd,Ukraine,high
+SUP036,Stellar Electronics,Argentina,medium
+SUP037,Radiant Materials,Chile,low
+SUP038,Lumina Supply Co,Peru,high
+SUP039,Aurora Manufacturing,Colombia,medium
+SUP040,Cosmos Components,Ecuador,high
+SUP041,Nova Logistics Inc,Malaysia,medium
+SUP042,Orbit Electronics,Philippines,high
+SUP043,Eclipse Industries,Vietnam,medium
+SUP044,Summit Supplies,Thailand,medium
+SUP045,Vision Manufacturing,Cambodia,high
+SUP046,Horizon Parts Ltd,Laos,high
+SUP047,Beacon Electronics,Myanmar,high
+SUP048,Sterling Components,Bangladesh,high
+SUP049,Pinnacle Industrial,Pakistan,high
+SUP050,Compass Supply Chain,Sri Lanka,high
+SUP051,Velocity Manufacturing,Israel,low
+SUP052,Trinity Electronics,UAE,medium
+SUP053,Unity Components,Saudi Arabia,medium
+SUP054,Harmony Industrial,Egypt,high
+SUP055,Symphony Parts Ltd,Kenya,high
+SUP056,Rhythm Manufacturing,South Africa,medium
+SUP057,Melody Logistics,Nigeria,high
+SUP058,Melody Electronics,Ghana,high
+SUP059,Cascade Components,Morocco,medium
+SUP060,Waterfall Supply Co,Tunisia,high
+SUP061,Serene Manufacturing,Mexico,low
+SUP062,Tranquil Electronics,Honduras,high
+SUP063,Peaceful Parts Ltd,Guatemala,high
+SUP064,Calm Industrial,El Salvador,high
+SUP065,Serenity Supplies,Costa Rica,medium
+SUP066,Haven Manufacturing,Panama,medium
+SUP067,Shelter Logistics,Colombia,medium
+SUP068,Refuge Electronics,Venezuela,high
+SUP069,Sanctuary Parts Ltd,Ecuador,high
+SUP070,Fortress Industrial,Peru,high
+SUP071,Bastion Components,Bolivia,high
+SUP072,Stronghold Supply Co,Paraguay,high
+SUP073,Citadel Manufacturing,Uruguay,low
+SUP074,Rampart Electronics,Dominican Republic,medium
+SUP075,Bulwark Parts Ltd,Jamaica,high
+SUP076,Fastness Industrial,Trinidad and Tobago,high
+SUP077,Durability Supplies,Bahamas,medium
+SUP078,Resilience Manufacturing,Barbados,low
+SUP079,Robustness Logistics,Belize,high
+SUP080,Sturdiness Electronics,Nicaragua,high
+SUP081,Solidity Parts Ltd,Cuba,high
+SUP082,Toughness Supply Co,Haiti,high
+SUP083,Vigor Manufacturing,Puerto Rico,medium
+SUP084,Endurance Industrial,Virgin Islands,low
+SUP085,Stamina Components,Turks and Caicos,low
+SUP086,Potency Supplies,Cayman Islands,low
+SUP087,Vitality Manufacturing,Antigua and Barbuda,medium
+SUP088,Vivacity Logistics,Saint Lucia,high
+SUP089,Verve Electronics,Grenada,high
+SUP090,Vibrance Parts Ltd,Saint Vincent,high
+SUP091,Vivid Supply Co,Dominica,high
+SUP092,Vibrant Manufacturing,Saint Kitts,medium
+SUP093,Vitalic Industrial,Montserrat,high
+SUP094,Vigorous Components,Anguilla,low
+SUP095,Vigil Supplies,British Virgin Islands,low
+SUP096,Vigilant Manufacturing,US Virgin Islands,low
+SUP097,Vigilance Logistics,Puerto Rico,medium
+SUP098,Vigilant Electronics,US Minor Islands,low
+SUP099,Vigilante Parts Ltd,Wake Island,low
+SUP100,Vigilar Supply Co,Guam,medium

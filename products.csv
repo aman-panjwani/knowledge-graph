@@ -1,0 +1,101 @@
+product_id,product_name,category
+PROD001,Steel Sheets,Raw Materials
+PROD002,Aluminum Ingots,Raw Materials
+PROD003,Copper Wire,Raw Materials
+PROD004,Plastic Pellets,Raw Materials
+PROD005,Glass Panels,Raw Materials
+PROD006,Rubber Compounds,Raw Materials
+PROD007,Microchips,Electronics Components
+PROD008,Circuit Boards,Electronics Components
+PROD009,LED Lights,Electronics Components
+PROD010,Power Supplies,Electronics Components
+PROD011,Connectors,Electronics Components
+PROD012,Sensors,Electronics Components
+PROD013,Motors,Electronics Components
+PROD014,Transformers,Electronics Components
+PROD015,Capacitors,Electronics Components
+PROD016,Resistors,Electronics Components
+PROD017,Ball Bearings,Mechanical Parts
+PROD018,Gears,Mechanical Parts
+PROD019,Screws,Mechanical Parts
+PROD020,Bolts,Mechanical Parts
+PROD021,Valves,Mechanical Parts
+PROD022,Pumps,Mechanical Parts
+PROD023,Hydraulic Cylinders,Mechanical Parts
+PROD024,Pneumatic Actuators,Mechanical Parts
+PROD025,Gaskets,Mechanical Parts
+PROD026,Springs,Mechanical Parts
+PROD027,Transmission Fluid,Fluids and Lubricants
+PROD028,Engine Oil,Fluids and Lubricants
+PROD029,Coolant,Fluids and Lubricants
+PROD030,Grease,Fluids and Lubricants
+PROD031,Hydraulic Oil,Fluids and Lubricants
+PROD032,Sealant,Fluids and Lubricants
+PROD033,Fastener Kits,Fasteners
+PROD034,Rivets,Fasteners
+PROD035,Nuts,Fasteners
+PROD036,Washers,Fasteners
+PROD037,Rivnuts,Fasteners
+PROD038,Clips,Fasteners
+PROD039,Clamps,Hardware
+PROD040,Hinges,Hardware
+PROD041,Handles,Hardware
+PROD042,Locks,Hardware
+PROD043,Brackets,Hardware
+PROD044,Rails,Hardware
+PROD045,Cable Assemblies,Wiring and Cables
+PROD046,Harnesses,Wiring and Cables
+PROD047,Control Cables,Wiring and Cables
+PROD048,Power Cables,Wiring and Cables
+PROD049,Fiber Optic Cables,Wiring and Cables
+PROD050,Conduit,Wiring and Cables
+PROD051,Thermal Insulation,Insulation Materials
+PROD052,Acoustic Foam,Insulation Materials
+PROD053,Foam Padding,Insulation Materials
+PROD054,Reflective Insulation,Insulation Materials
+PROD055,Weatherstripping,Insulation Materials
+PROD056,Composite Panels,Composite Materials
+PROD057,Carbon Fiber Sheets,Composite Materials
+PROD058,Fiberglass Cloth,Composite Materials
+PROD059,Resin,Composite Materials
+PROD060,Epoxy,Composite Materials
+PROD061,Industrial Coatings,Paints and Coatings
+PROD062,Protective Primers,Paints and Coatings
+PROD063,Polyurethane Paint,Paints and Coatings
+PROD064,Enamel Paint,Paints and Coatings
+PROD065,Powder Coat,Paints and Coatings
+PROD066,Stainless Steel Tubing,Metal Tubing
+PROD067,Carbon Steel Pipe,Metal Tubing
+PROD068,Aluminum Tubing,Metal Tubing
+PROD069,Brass Fittings,Metal Tubing
+PROD070,Copper Tubing,Metal Tubing
+PROD071,Titanium Alloy,Specialty Metals
+PROD072,Nickel Alloy,Specialty Metals
+PROD073,Chromium,Specialty Metals
+PROD074,Molybdenum,Specialty Metals
+PROD075,Tungsten,Specialty Metals
+PROD076,Industrial Filters,Filters
+PROD077,Air Filters,Filters
+PROD078,Hydraulic Filters,Filters
+PROD079,Oil Filters,Filters
+PROD080,Water Filters,Filters
+PROD081,Battery Cells,Power Systems
+PROD082,Battery Packs,Power Systems
+PROD083,Solar Panels,Power Systems
+PROD084,Inverters,Power Systems
+PROD085,Chargers,Power Systems
+PROD086,Control Units,Control Systems
+PROD087,Programmable Logic Controllers,Control Systems
+PROD088,Industrial Computers,Control Systems
+PROD089,Touchscreen Interfaces,Control Systems
+PROD090,Data Loggers,Control Systems
+PROD091,Safety Equipment,Safety Products
+PROD092,Hard Hats,Safety Products
+PROD093,Safety Goggles,Safety Products
+PROD094,Gloves,Safety Products
+PROD095,Respirators,Safety Products
+PROD096,Emergency Lighting,Safety Products
+PROD097,Conveyor Belts,Material Handling
+PROD098,Rollers,Material Handling
+PROD099,Pulleys,Material Handling
+PROD100,Chains,Material Handling
